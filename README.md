@@ -25,7 +25,7 @@ mostra associações nos dados, sem afirmar causalidade.
 ## Dados
 
 - Fonte: `vehicles_us.csv` (anúncios de veículos, incluído no repositório).
-- [confirmar: número de anúncios e período, a partir do notebook de EDA]
+- Amostra: anúncios de veículos usados (vehicles_us.csv), explorados no notebook de EDA em notebooks/EDA.ipynb.
 
 ## Tecnologias
 
